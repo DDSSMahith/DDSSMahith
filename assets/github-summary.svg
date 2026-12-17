@@ -9,7 +9,7 @@
 <text x="47.0" y="87.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="600" text-anchor="start">Total Stars Earned:</text>
 <text x="344.0" y="87.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="700" text-anchor="start">46</text>
 <text x="47.0" y="114.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="600" text-anchor="start">Total Commits (last year):</text>
-<text x="344.0" y="114.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="700" text-anchor="start">97</text>
+<text x="344.0" y="114.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="700" text-anchor="start">98</text>
 <text x="47.0" y="141.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="600" text-anchor="start">Total PRs (last year):</text>
 <text x="344.0" y="141.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="700" text-anchor="start">14</text>
 <text x="47.0" y="168.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="13px" font-weight="600" text-anchor="start">Total Issues (last year):</text>
@@ -27,7 +27,7 @@
 <rect x="20" y="251" width="860" height="220" rx="11" fill="#0b100d" stroke="#39443e" stroke-width="1.4"/>
 <text x="46.0" y="283.0" fill="#b6d900" font-family="Arial, sans-serif" font-size="15px" font-weight="700" text-anchor="start">CONTRIBUTIONS &amp; STREAKS</text>
 <path d="M306 304V449M594 304V449" stroke="#59645d" stroke-width="1"/>
-<text x="163.0" y="350.0" fill="#b6d900" font-family="Arial, sans-serif" font-size="31px" font-weight="700" text-anchor="middle">1,015</text>
+<text x="163.0" y="350.0" fill="#b6d900" font-family="Arial, sans-serif" font-size="31px" font-weight="700" text-anchor="middle">1,016</text>
 <text x="163.0" y="377.0" fill="#b6d900" font-family="Arial, sans-serif" font-size="13px" font-weight="600" text-anchor="middle">Total Contributions</text>
 <text x="163.0" y="405.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="middle">2025-12-17 – 2026-12-17</text>
 <circle cx="450" cy="350" r="40" fill="none" stroke="#ABD200" stroke-width="5" mask="url(#mask_out_ring_behind_fire)" style="opacity:0;animation:fadein .5s linear forwards .4s"/>
@@ -40,18 +40,18 @@
 <text x="737.0" y="405.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="middle">2026-06-28 – 2026-07-31</text>
 <rect x="20" y="486" width="860" height="205" rx="11" fill="#0b100d" stroke="#39443e" stroke-width="1.4"/>
 <text x="46.0" y="520.0" fill="#b6d900" font-family="Arial, sans-serif" font-size="17px" font-weight="700" text-anchor="start">MOST USED LANGUAGES</text>
-<rect x="46.00" y="545.0" width="638.71" height="11" fill="#DA5B0B"/>
-<rect x="684.71" y="545.0" width="54.01" height="11" fill="#3178c6"/>
-<rect x="738.73" y="545.0" width="37.70" height="11" fill="#3572A5"/>
-<rect x="776.43" y="545.0" width="20.38" height="11" fill="#f1e05a"/>
-<rect x="796.81" y="545.0" width="16.35" height="11" fill="#222c37"/>
-<rect x="813.17" y="545.0" width="40.83" height="11" fill="#8b949e"/>
+<rect x="46.00" y="545.0" width="638.40" height="11" fill="#DA5B0B"/>
+<rect x="684.40" y="545.0" width="53.99" height="11" fill="#3178c6"/>
+<rect x="738.39" y="545.0" width="38.08" height="11" fill="#3572A5"/>
+<rect x="776.47" y="545.0" width="20.37" height="11" fill="#f1e05a"/>
+<rect x="796.84" y="545.0" width="16.35" height="11" fill="#222c37"/>
+<rect x="813.19" y="545.0" width="40.81" height="11" fill="#8b949e"/>
 <circle cx="49" cy="581" r="5" fill="#DA5B0B"/>
-<text x="62.0" y="585.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="start">Jupyter Notebook  79.05%</text>
+<text x="62.0" y="585.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="start">Jupyter Notebook  79.01%</text>
 <circle cx="49" cy="609" r="5" fill="#3178c6"/>
 <text x="62.0" y="613.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="start">TypeScript  6.68%</text>
 <circle cx="49" cy="637" r="5" fill="#3572A5"/>
-<text x="62.0" y="641.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="start">Python  4.67%</text>
+<text x="62.0" y="641.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="start">Python  4.71%</text>
 <circle cx="443" cy="581" r="5" fill="#f1e05a"/>
 <text x="456.0" y="585.0" fill="#59b78d" font-family="Arial, sans-serif" font-size="11px" font-weight="400" text-anchor="start">JavaScript  2.52%</text>
 <circle cx="443" cy="609" r="5" fill="#222c37"/>
