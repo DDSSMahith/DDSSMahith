@@ -29,7 +29,7 @@ BADGES = {
     ),
     "css3-badge.svg": (
         "CSS3", "#1572B6", "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/"
-        "css3/css3-original.svg", "svg", 50,
+        "css3/css3-original.svg", "svg", 60,
     ),
     "pillow-badge.svg": (
         "Pillow", "#306998", "https://python-pillow.org/assets/images/pillow-logo-248x250.png",
