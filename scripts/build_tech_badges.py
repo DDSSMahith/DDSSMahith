@@ -12,6 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 
 BADGES = {
+    "java-badge.svg": (
+        "Java", "#ED8B00", "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/"
+        "java/java-original.svg", "svg", 53,
+    ),
     "aws-badge.svg": (
         "AWS", "#232F3E", "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/"
         "amazonwebservices/amazonwebservices-original.svg", "svg", 48,
