@@ -2,7 +2,7 @@
   <h1>D D S S Mahith</h1>
   <p>AI &amp; ML Engineer specializing in Computer Vision, Full Stack Development, and workflow automation.</p>
   <p>
-    <a href="https://ddssmahith.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://ddssmahith.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/d-d-s-s-mahith"><img src="./assets/linkedin-badge.svg" alt="LinkedIn" /></a>
     <a href="mailto:ddssmahith11@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
     <a href="https://github.com/DDSSMahith"><img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
